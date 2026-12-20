@@ -1,0 +1,33 @@
+AI LOST-AND-FOUND NOTICE GENERATOR FOR CAMPUS
+Preetam Mahanna | SCA25MCA125
+
+BEFORE CLASS
+Install Python for Windows (include the py launcher) and Ollama for Windows.
+Open Ollama. Extract the entire ZIP. Double-click Start_Demo.bat.
+Keep the terminal open. First launch installs Streamlit and downloads Qwen2.5 1.5B.
+Allow time for this before class. No API key is required.
+If a browser does not open, copy the Local URL printed in the terminal.
+To stop the demo, click the terminal and press Ctrl+C.
+
+90-SECOND DEMONSTRATION
+1. Say: "Students often have the details of a lost item but need a clear
+   message for their class group. My app turns a few words into an editable notice."
+2. Select Found. Type: blue bottle outside computer lab after lunch
+   Click Generate notice. Read the actual result. Check that the writer found
+   the bottle, that it was outside the lab, and that the time is after lunch.
+3. Select Lost. Type: silver key, maybe near canteen
+   Generate again. Point out whether the model kept 'maybe' or 'possibly'.
+   If it made the place definite, point out the mistake and correct it in the draft.
+4. Edit a word in the draft and copy it. Say: "The student checks the details
+   and decides where to share it."
+5. If time permits, leave the description blank and click Generate notice.
+   Show how the app asks for item details.
+
+HOW IT WORKS
+Streamlit displays the form. Python sends the role, description and writing
+instructions to Qwen2.5 through Ollama on your laptop. The reply appears in
+an editable box. The app does not automatically post notices.
+
+ILLUSTRATIVE OUTPUT FOR REHEARSAL
+"I lost a silver key, possibly near the canteen. Please let me know if you
+have seen it." Actual model wording may differ.
